@@ -1,0 +1,6 @@
+{
+  "name": "Centurion 100",
+  "description": "A curated 100-in-1 arcade, puzzle, board, card, word, and reflex game collection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
